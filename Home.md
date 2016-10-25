@@ -8,4 +8,4 @@
 - IPA 辞書をダウンロード
 
 ### nwのインストール
-`npm install nw --nwjs_build_type=sdk`
+`npm -g install nw@0.18.0-sdk`
