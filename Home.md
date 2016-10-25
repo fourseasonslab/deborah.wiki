@@ -9,3 +9,8 @@
 
 ### nwのインストール
 `npm -g install nw@0.18.0-sdk`
+
+### Windowsでは
+- HTML, JSはutf-8
+- MecabはShift-jis
+- mecab-liteを使用
