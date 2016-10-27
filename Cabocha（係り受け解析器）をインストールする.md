@@ -1,15 +1,17 @@
 # Cabochaのインストール
 https://taku910.github.io/cabocha/
 からダウンロード
-* 解凍したフォルダに移動して
+
+解凍したフォルダに移動して
 * ./configure
 * make
 * sudo make install
 
 ## 事前にCRF++がインストールされている必要がある
-CRF++はここから
 http://taku910.github.io/crfpp/#source
-* 解凍したフォルダに移動して
+からダウンロード
+
+解凍したフォルダに移動して
 * ./configure
 * make
 * sudo make install
