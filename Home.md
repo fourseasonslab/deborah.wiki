@@ -10,7 +10,7 @@
 
 ## mecabをnodejsから扱えるようにする
 ```
-npm install mecab-lite
+npm install -g mecab-lite
 ```
 
 ### nwのインストール
