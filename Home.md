@@ -7,6 +7,12 @@
 - それを解凍
 - IPA 辞書をダウンロード
 
+
+## mecabをnodejsから扱えるようにする
+```
+npm install mecab-lite
+```
+
 ### nwのインストール
 `npm -g install nw@0.18.0-sdk`
 
