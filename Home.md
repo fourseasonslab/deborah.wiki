@@ -6,6 +6,10 @@
 - `mecab-0.996.tar.gz`をダウンロード
 - それを解凍
 - IPA 辞書をダウンロード
+- IPA 辞書は以下のconfigureで。
+````
+./configure --with-charset=utf8
+````
 
 
 ## mecabをnodejsから扱えるようにする
