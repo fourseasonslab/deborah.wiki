@@ -24,3 +24,8 @@ sudo npm install -g mecab-lite
 - HTML, JSはutf-8
 - MecabはShift-jis
 - mecab-liteを使用
+
+## typescriptを入れる
+````
+sudo npm install -g typescript
+````
