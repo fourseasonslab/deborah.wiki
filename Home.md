@@ -29,3 +29,7 @@ sudo npm install -g mecab-lite
 ````
 sudo npm install -g typescript
 ````
+
+## typescriptのバージョンが正しく表示されない（1.0.3.0などとなる）場合
+恐らくVisualStudioが原因。環境変数を見直すべし。
+http://kiyokura.hateblo.jp/entry/2015/10/13/224800
