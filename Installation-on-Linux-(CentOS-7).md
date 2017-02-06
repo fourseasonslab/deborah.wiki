@@ -12,7 +12,7 @@ vi settings.json
 
 sudo yum install gcc
 sudo yum install wget
-sudo yum install gcc-g++
+sudo yum install gcc-c++
 
 node deborah.js
 ```
