@@ -1,0 +1,13 @@
+## CentOS7
+```
+ssh-keygen
+cat ~/.ssh/id_rsa.pub
+sudo yum install git
+git clone git@github.com:fourseasonslab/deborah.git
+git checkout develop
+sudo yum install epel-release
+sudo yum install nodejs
+npm install
+vi settings.json
+node deborah.js
+```
