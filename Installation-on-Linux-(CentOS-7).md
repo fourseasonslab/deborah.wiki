@@ -9,5 +9,10 @@ sudo yum install epel-release
 sudo yum install nodejs
 npm install
 vi settings.json
+
+sudo yum install gcc
+sudo yum install wget
+sudo yum install gcc-g++
+
 node deborah.js
 ```
