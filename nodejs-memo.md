@@ -4,6 +4,6 @@
 
 ### どうすればいいの？
 - package.jsonを作成する。
-- npmでパッケージを追加する際は、常に`npm install --save-dev npmパッケージ名`とする。
- - これにより、依存関係パッケージがpackage.jsonに記録される。
+- `npm install パッケージ名`
+  - この直後に`-D`をつければ、devDependencyに追加、`-S`をつければ、dependencyに追加される。（自動でpackage.jsonが更新される）
 - node_modulesはgitでは管理しない（除外する）。なぜなら、`npm install`とするだけで簡単に復元できるからである。
