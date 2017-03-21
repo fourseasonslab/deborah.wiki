@@ -27,7 +27,7 @@ http://taku910.github.io/crfpp/#source
 
 を実行してからやり直してみる
 
-##それでもだめなら
+##　それでもだめなら
 * export CPATH=/usr/local/include
 * export LIBRARY_PATH=/usr/local/lib
 
