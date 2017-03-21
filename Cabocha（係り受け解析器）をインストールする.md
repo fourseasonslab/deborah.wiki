@@ -27,6 +27,12 @@ http://taku910.github.io/crfpp/#source
 
 を実行してからやり直してみる
 
+##それでもだめなら
+* export CPATH=/usr/local/include
+* export LIBRARY_PATH=/usr/local/lib
+
+を実行してから./configureからやり直してみる
+
 ## インストールできたら
 コマンドは
 * cabocha
