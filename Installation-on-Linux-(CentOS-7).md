@@ -16,3 +16,8 @@ sudo yum install gcc-c++
 
 node deborah.js
 ```
+
+if you want to develop deborah, additional dependencies are required.
+```
+npm install -g typescript
+```
