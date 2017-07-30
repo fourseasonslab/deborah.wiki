@@ -34,3 +34,9 @@ make
 sudo make install
 cd ..
 ```
+
+## cabocha
+- https://taku910.github.io/cabocha/
+```
+
+```
