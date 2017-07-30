@@ -49,3 +49,8 @@ cd cabocha-0.69
 make
 sudo make install
 ```
+
+## sample jawiki vector for word2vec
+```
+wget https://drive.google.com/uc?id=0B3Oy31CkE6qvNlktc002Rl9Bdmc -O vectors-jawiki-20170215-001.bin
+```
