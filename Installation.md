@@ -19,5 +19,18 @@ tar -xvf mecab-0.996.tar.gz
 cd mecab-0.996
 ./configure
 make
+sudo make install
+cd ..
+```
 
+## mecab-ipadic
+- http://taku910.github.io/mecab/
+```
+wget https://drive.google.com/uc?id=0B4y35FiV1wh7MWVlSDBCSXZMTXM -O mecab-ipadic-2.7.0-20070801.tar.gz
+tar -xvf mecab-ipadic-2.7.0-20070801.tar.gz
+cd mecab-ipadic-2.7.0-20070801
+./configure --with-charset=utf8
+make
+sudo make install
+cd ..
 ```
