@@ -40,9 +40,9 @@ cd ..
 - https://drive.google.com/drive/folders/0B3Oy31CkE6qvNGdaanBYNGM2NWM?usp=sharing
 ```
 wget https://drive.google.com/uc?id=0B3Oy31CkE6qvS0FBelltUlJsR00 -O cabocha-0.69.tar.gz
-wget https://drive.google.com/uc?id=0B3Oy31CkE6qvMlpTaEpSU0hRMkU -O model.tar.gz
+wget https://drive.google.com/uc?id=0B3Oy31CkE6qvMlpTaEpSU0hRMkU -O cabocha-model.tar.gz
 tar xvf cabocha-0.69.tar.gz
-tar xvf model.tar.gz
+tar xvf cabocha-model.tar.gz
 mv model cabocha-0.69/
 cd cabocha-0.69
 ./configure  --with-charset=utf8
