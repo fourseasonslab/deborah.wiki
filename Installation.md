@@ -1,4 +1,13 @@
-# Installation
+# Setup environment
+## Mac OSX
+```
+brew install nodejs
+npm install -g n
+sudo n latest
+brew install mecab mecab-ipadic cabocha
+```
+
+## general
 ## crfpp
 - https://taku910.github.io/crfpp/
 ```
