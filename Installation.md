@@ -64,12 +64,15 @@ sudo make install
 wget https://drive.google.com/uc?id=0B3Oy31CkE6qvNlktc002Rl9Bdmc -O vectors-jawiki-20170215-001.bin
 ```
 
-## ubuntu
+## ubuntu 16.04
 ```
 sudo apt install npm
 sudo npm install -g n
 sudo n latest
 sudo npm install -g typescript
+
+sudo apt install mecab libmecab-dev mecab-ipadic-utf8
+
 # in root dir of deborah repository
 npm install
 ```
